@@ -1,0 +1,10 @@
+pandas
+numpy
+streamlit
+plotly
+scikit-learn
+fastapi
+uvicorn
+fpdf
+
+# use of this is :  when some one clone your repo then it will only need to run "pip install -r requirements.txt" this command will install all the dependencies listed in the requirements.txt file, ensuring that the user has all the necessary packages to run your project without having to install each one individually.
